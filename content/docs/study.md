@@ -24,27 +24,27 @@ weight: 3
 我们可以点击右上角的“登录”来登录你的账号。什么？你不知道自己的账号是什么？没关系，点开后的登录方式选择“账号密码”，如 [图：选择登录方式](#fig-prove3)。然后填写你的学号和身份证后6位，如 [图：填写学号和身份证后6位](#fig-prove4)。不出意外，没被别人改过得话，点击“登录”按钮就可以登录了。
 
 <a id="fig-prove3"></a>
-![选择登录方式](https://imgchr.com/i/pnzig41)
+![选择登录方式](https://imgchr.com/2026/12/06/pnzig41.webp)
 
 *选择登录方式*
 
 <a id="fig-prove4"></a>
-![填写学号和身份证后6位](https://imgchr.com/i/pnzicNR)
+![填写学号和身份证后6位](https://imgchr.com/2026/12/06/pnzicNR.webp)
 
 *填写学号和身份证后6位*
 
 然后，你就可以点击主页顶部菜单栏的“业务办理”，点击“中文成绩证明”，稍作等待，就能看到你的成绩证明了。
 
 <a id="fig-prove56"></a>
-![业务办理](https://imgchr.com/i/pnziR9x)
-![中文成绩证明](https://imgchr.com/i/pnziW36)
+![业务办理](https://imgchr.com/2026/12/06/pnziR9x.webp)
+![中文成绩证明](https://imgchr.com/2026/12/06/pnziW36.webp)
 
 *图：业务办理与中文成绩证明*
 
 然后，点击右边蓝色的打印机形状的按钮，就可以打印了，如 [图：打印成绩证明](#fig-prove7)。每个学生可以免费打印10次。
 
 <a id="fig-prove7"></a>
-![打印成绩证明](https://imgchr.com/i/pnzi7Ed)
+![打印成绩证明](https://imgchr.com/2026/12/06/pnzi7Ed.webp)
 
 *图：打印成绩证明*
 
