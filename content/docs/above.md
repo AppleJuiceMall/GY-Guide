@@ -11,10 +11,7 @@ weight: 2
 
 如果你也有一些想要学弟学妹避雷或者是有意思想要分享的内容，欢迎填写问卷 [https://jsj.top/f/Y4QEkd](https://jsj.top/f/Y4QEkd)、在 GitHub 提交 Issue 或者直接发邮件给本文主要执笔者 [druvis1023@hotmail.com](mailto:druvis1023@hotmail.com)，来为这本《广雅生存手册（高中）》添砖加瓦！
 
-<a id="fig-con_qr"></a>
-![问卷二维码](/pics/contribute/contribute_QR.png)
-
-*问卷二维码*
+![问卷二维码](https://s41.ax1x.com/2026/12/06/pnziQc8.jpg)
 
 如果你是第一次住宿，或者说准备开学了，那么，这里将会告诉你有什么需要准备的，类似一个“开学清单”的东西：
 
