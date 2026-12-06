@@ -37,7 +37,7 @@ weight: 3
 
 <a id="fig-prove56"></a>
 ![业务办理](https://s41.ax1x.com/2026/12/06/pnziR9x.webp)
-![中文成绩证明](https://imgchr.com/2026/12/06/pnziW36.webp)
+![中文成绩证明](https://s41.ax1x.com/2026/12/06/pnziW36.webp)
 
 *图：业务办理与中文成绩证明*
 
