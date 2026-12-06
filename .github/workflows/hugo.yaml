@@ -52,7 +52,8 @@ jobs:
             hugo-${{ runner.os }}-
 
       - name: Build Web
-        run: hugo --minify --gc --baseURL "https://applejuicemall.github.io/GY-Guide/"
+        # 必须与 hugo.toml 的 baseURL 一致：自定义域名下站点位于根路径
+        run: hugo --minify --gc --baseURL "https://guide.juicemall.org/"
 
       - name: Deploy Web
         uses: peaceiris/actions-gh-pages@v4

@@ -4,9 +4,10 @@
 # 文档：https://imfing.github.io/hextra/zh-cn/docs/guide/
 # ============================================================================
 
-# GitHub Pages 项目站点地址，末尾的 / 不能省略。
+# 站点绑定 GitHub Pages 自定义域名（CNAME 见 static/CNAME），
+# 发布到域名根路径，不再是 /GY-Guide/ 子路径。末尾的 / 不能省略。
 # 本地调试用 `hugo server` 时会自动改用 http://localhost:1313/
-baseURL = "https://applejuicemall.github.io/GY-Guide/"
+baseURL = "https://guide.juicemall.org/"
 
 title = "广雅生存手册"
 locale = "zh-cn"
