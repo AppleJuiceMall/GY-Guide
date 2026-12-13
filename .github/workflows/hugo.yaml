@@ -3,7 +3,7 @@ name: deploy
 on:
   push:
     branches:
-      - docs
+      - main
   # 允许在 Actions 页面手动触发一次构建部署
   workflow_dispatch:
 
@@ -21,7 +21,7 @@ jobs:
     env:
       # 与主题要求保持一致（Hextra 需要 >= 0.146.0 的 extended 版）
       # 固定版本，避免上游发布新版本导致构建突然失败
-      HUGO_VERSION: 0.168.0
+      HUGO_VERSION: latest
       HUGO_ENVIRONMENT: production
       # Hugo 的构建缓存目录，配合下面的 cache 步骤复用
       HUGO_CACHEDIR: ${{ github.workspace }}/.hugo_cache
@@ -39,7 +39,7 @@ jobs:
         uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: ${{ env.HUGO_VERSION }}
-          extended: true
+          dart-sass-veraion: 1.108.2
 
       - name: Cache Hugo resources
         uses: actions/cache@v4
